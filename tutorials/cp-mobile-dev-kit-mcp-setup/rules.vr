@@ -1,0 +1,31 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is the primary purpose of the mobile development kit (MDK) MCP Server?
+
+###Match
+@stored-in-ims
+[ ] To replace the SAP MDK CLI tools entirely
+[ ] To provide AI agents with MDK knowledge, best practices, and tooling for agentic development
+[ ] To deploy MDK applications directly to SAP BTP
+[ ] To manage mobile device configurations for MDK apps
+[VALIDATE_3]
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+Which of the following actions are required to configure an MCP client (VS Code + Cline) to connect to the mobile development kit (MDK) MCP Server?
+
+###Match
+@stored-in-ims
+[ ] Install Visual Studio Code and the Cline extension
+[ ] Add the MDK MCP server configuration under the mcpServers section in the JSON settings
+[ ] Create an AGENTS.md file before installing Node.js
+[ ] Restart Visual Studio Code if the MCP server does not appear immediately
+[VALIDATE_5]
+
+

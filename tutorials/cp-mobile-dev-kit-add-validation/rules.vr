@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+For which example, validation rule returns false?
+
+###Match
+@stored-in-ims
+[ ] test@sap.com
+[ ] sap.com
+[ ] @
+[VALIDATE_3]

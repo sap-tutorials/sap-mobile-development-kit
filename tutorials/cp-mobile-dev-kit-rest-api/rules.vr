@@ -1,0 +1,27 @@
+[VALIDATE_11]
+###Rule
+multiple-choice
+
+###Question
+What options are there in the RequestProperties object part of RestService SendRequest action?
+
+###Match
+@stored-in-ims
+[ ] Method
+[ ] Output
+[ ] Body
+[ ] Headers
+[VALIDATE_11]
+
+
+
+[VALIDATE_13]
+###Rule
+exact-match-precise
+
+###Question
+What is the _Type value for CreatePet.action?(Hint: Open CreatePet.action in Text editor)
+
+###Match
+@stored-in-ims
+[VALIDATE_13]

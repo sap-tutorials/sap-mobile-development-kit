@@ -1,0 +1,26 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which properties are part of ConnectionSettings in BrandedSettings.json file?
+
+###Match
+@stored-in-ims
+[ ] AppId
+[ ] AllowCerts
+[ ] ClientId
+[ ] UrlScheme
+[VALIDATE_3]
+
+
+[VALIDATE_5]
+###Rule
+exact-match-precise
+
+###Question
+What is the default value for AppVersion in the MDKProject.json?
+
+###Match
+@stored-in-ims
+[VALIDATE_5]

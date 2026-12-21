@@ -1,0 +1,42 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+In general, there are two databases in a mobile offline store. What are those?
+
+###Match
+@stored-in-ims
+[ ] UltraLite (.udb)
+[ ] RequestQueue (.rq.udb)
+[ ] Both of above
+[VALIDATE_1]
+
+
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which component distributes the mobile development kit (MDK) metadata to the MDK Mobile client?
+
+###Match
+@stored-in-ims
+[ ] SAP Fiori
+[ ] SAP Business Application Studio
+[ ] MDK client
+[ ] SAP Mobile Services
+[VALIDATE_2]
+
+
+[VALIDATE_4]
+###Rule
+exact-match-precise
+
+###Question
+What is the ActionResult value set in the Customers_DeleteEntity.action?
+
+###Match
+@stored-in-ims
+[VALIDATE_4]

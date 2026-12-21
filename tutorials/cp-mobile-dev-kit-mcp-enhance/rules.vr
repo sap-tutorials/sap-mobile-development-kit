@@ -1,0 +1,29 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which MCP tool is used to access MDK documentation and best practices in a contextual way?
+
+###Match
+@stored-in-ims
+[ ] mdk-create
+[ ] mdk-docs
+[ ] mdk-deploy
+[ ] mdk-manage
+[VALIDATE_2]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+How was the total number of sales orders displayed on the Sales Orders list page?
+
+###Match
+@stored-in-ims
+[ ] By hardcoding the value in the page definition
+[ ] By modifying the OData service metadata
+[ ] By generating a JavaScript file using the MCP agent and binding it to the caption property
+[ ] By adding a rule to the offline store configuration
+[VALIDATE_5]

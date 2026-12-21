@@ -1,0 +1,25 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which option is not available in the SAP Mobile Services Push Configuration?
+
+###Match
+@stored-in-ims
+[ ] Apple
+[ ] BlackBerry
+[ ] Android
+[ ] Baidu
+[VALIDATE_2]
+
+[VALIDATE_5]
+###Rule
+exact-match-precise
+
+###Question
+What value was assigned for aps-environment key (iOS) in this tutorial?
+
+###Match
+@stored-in-ims
+[VALIDATE_5]

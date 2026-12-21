@@ -1,0 +1,13 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which statement is not true?
+
+###Match
+@stored-in-ims
+[ ] You can upload a launch icon during create Build job.
+[ ] Cloud Build service allows you to generate signing profile for Android & iOS.
+[ ] You can build a custom MDK client for Android & iOS platforms.
+[VALIDATE_4]

@@ -1,0 +1,10 @@
+[VALIDATE_4]
+###Rule
+exact-match
+
+###Question
+What value was entered for DetailImage property of the Object Header control in Customers_Detail.page?
+
+###Match
+@stored-in-ims
+[VALIDATE_4]

@@ -1,0 +1,58 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which language extension for CSS is used by the mobile development kit for styling applications?
+
+###Match
+@stored-in-ims
+[ ] CSS Cleaner
+[ ] Leaner Style Sheets (LESS)
+[ ] Stylus
+[ ] Syntactically Awesome Style Sheets (Sass)
+[VALIDATE_3]
+
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+If you want to style 2 toolbar items with the same color, which syntax is correct?
+
+###Match
+@stored-in-ims
+[ ] #UploadToolbarItem & #LogoutToolbarItem  { color: #FFF4E6;}
+[ ] #UploadToolbarItem, #LogoutToolbarItem  { color: #FFF4E6;}
+[ ] #UploadToolbarItem#LogoutToolbarItem  { color: #FFF4E6;}
+[ ] Not possible to combine in a single expression
+[VALIDATE_4]
+
+
+[VALIDATE_6]
+###Rule
+exact-match-precise
+
+###Question
+What is the class name being used to style the Customer button?
+
+###Match
+@stored-in-ims
+[VALIDATE_6]
+
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+What is a main advantage of using Leaner Style Sheets (LESS) for styling apps?
+
+###Match
+@stored-in-ims
+[ ] You can style with SAP Fiori
+[ ] You can define reusable variables
+[ ] It replaces CSS brackets
+[ ] It offers support for JavaScript code
+[VALIDATE_7]

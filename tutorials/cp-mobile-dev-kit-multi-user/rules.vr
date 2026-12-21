@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Is it mandatory to enable passcode policy in server side app configuration if multiple user mode is enabled?
+
+###Match
+@stored-in-ims
+[ ] No
+[ ] Yes
+[VALIDATE_5]
+

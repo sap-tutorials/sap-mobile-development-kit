@@ -1,0 +1,24 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which option is not available under Predefined for dropdown?
+
+###Match
+@stored-in-ims
+[ ] SAP Mobile Start
+[ ] SAP Mobile Services Client
+[ ] SAP Asset Manager
+[VALIDATE_1]
+
+[VALIDATE_7]
+###Rule
+exact-match-precise
+
+###Question
+What Message would be displayed in case Push register action fails?
+
+###Match
+@stored-in-ims
+[VALIDATE_7]

@@ -1,0 +1,25 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Can you drag & drop a Static item control without adding related static container control on the page area?
+
+###Match
+@stored-in-ims
+[ ] No, a static item control must be added to a container control of same type
+[ ] Yes, its possible
+[ ] None of above
+[VALIDATE_3]
+
+
+[VALIDATE_7]
+###Rule
+exact-match-precise
+
+###Question
+What is the NativeScript API used to open an URL?
+
+###Match
+@stored-in-ims
+[VALIDATE_7]

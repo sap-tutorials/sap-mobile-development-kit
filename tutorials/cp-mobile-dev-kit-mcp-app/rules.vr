@@ -1,0 +1,30 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which tool is primarily used by the MCP server to generate a new MDK project from a natural language prompt?
+
+###Match
+@stored-in-ims
+[ ] cf login
+[ ] mdk-create
+[ ] mdk-manage
+[ ] Mobile App Editor
+[VALIDATE_3]
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+Which of the following steps are required to successfully deploy and run the MDK application?
+
+###Match
+@stored-in-ims
+[ ] Logging into SAP BTP Cloud Foundry using the CF CLI
+[ ] Creating or selecting a Mobile Services app configuration
+[ ] Manually writing OData metadata files from scratch
+[ ] Deploying the project using the MCP server and mdk-manage tool
+[ ] Onboarding the app on a mobile device using a QR code
+[VALIDATE_5]

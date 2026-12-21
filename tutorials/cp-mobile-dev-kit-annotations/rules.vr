@@ -1,0 +1,27 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which page is not part of generated pages in Products folder?
+
+###Match
+@stored-in-ims
+[ ] Products_List.page
+[ ] Products_Create.page
+[ ] Products_Filter.page
+[ ] Products_Edit.page
+[ ] Products_Create.page
+[VALIDATE_4]
+
+
+[VALIDATE_6]
+###Rule
+exact-match-precise
+
+###Question
+What Entity Type was listed while adding a new MDK Annotation Component?
+
+###Match
+@stored-in-ims
+[VALIDATE_6]

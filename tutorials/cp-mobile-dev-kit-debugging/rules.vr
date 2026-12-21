@@ -1,0 +1,15 @@
+
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+What debugger type was chosen while creating a launch.json file?
+
+###Match
+@stored-in-ims
+[ ] iOS, Android
+[ ] NativeScript
+[ ] MDK
+[ ] None of above
+[VALIDATE_9]

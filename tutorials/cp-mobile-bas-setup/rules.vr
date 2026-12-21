@@ -1,0 +1,10 @@
+[VALIDATE_1]
+###Rule
+exact-match
+
+###Question
+Which option do you select to create a dev space for mobile development?
+
+###Match
+@stored-in-ims
+[VALIDATE_1]

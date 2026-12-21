@@ -1,0 +1,16 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+MDK supports deep linking into MDK applications using
+
+###Match
+@stored-in-ims
+[ ] telepathic communication
+[ ] MDK client URL scheme
+[ ] secret handshake with user device
+[ ] HTTP URLs via iOS Universal Links
+[ ] HTTP URLs via Android App Links
+[VALIDATE_4]
+
