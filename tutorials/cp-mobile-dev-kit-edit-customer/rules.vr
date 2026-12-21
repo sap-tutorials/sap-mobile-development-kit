@@ -1,0 +1,42 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+In which file format the mobile development kit (MDK) metadata is defined?
+
+###Match
+@stored-in-ims
+[ ] JSON
+[ ] HTML
+[ ] XML
+[ ] CSS
+[VALIDATE_1]
+
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+What features does SAP Business Application Studio offer for developing MDK apps?
+
+###Match
+@stored-in-ims
+[ ] Layout designer
+[ ] Debugger
+[ ] Java compiler
+[ ] Low-code environment
+[VALIDATE_5]
+
+
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+What is the ReadLink value set in Customers_UpdateEntity.action?
+
+###Match
+@stored-in-ims
+[VALIDATE_3]

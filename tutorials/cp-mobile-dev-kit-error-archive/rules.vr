@@ -1,0 +1,25 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What is the AffectedEntity referred in this tutorial?
+
+###Match
+@stored-in-ims
+[ ] A navigation property
+[ ] An entity set
+[ ] An action
+[VALIDATE_4]
+
+
+[VALIDATE_6]
+###Rule
+exact-match-precise
+
+###Question
+What is the default value set for affectedEntityType in ErrorArchive_DecideWhichEditPage.js?
+
+###Match
+@stored-in-ims
+[VALIDATE_6]

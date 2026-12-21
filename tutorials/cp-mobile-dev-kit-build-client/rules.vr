@@ -1,0 +1,45 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+What are some of the things you can do when building a custom mobile development kit Kit using the MDK SDK?
+
+###Match
+@stored-in-ims
+[ ] Providing your own customer app icon
+[ ] Providing your own signing profiles
+[ ] Deployment via EMM from the Apple App Store
+[ ] Customizing languages for onboarding screens
+[ ] Automatic access to newly delivered SAP innovations via App Store lifecycle management
+[VALIDATE_4]
+
+
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What are some of the prerequisites on your developer machine for using the MDK SDK?
+
+###Match
+@stored-in-ims
+[ ] Apache Tomcat
+[ ] SAP Fiori Launchpad
+[ ] NativeScript environment
+[ ] Node.js
+[VALIDATE_1]
+
+
+
+[VALIDATE_5]
+###Rule
+exact-match-precise
+
+###Question
+What is the default file name for storing the client logs? (Hint: Look at LogSettings block in BrandedSettings.json file)
+
+###Match
+@stored-in-ims
+[VALIDATE_5]

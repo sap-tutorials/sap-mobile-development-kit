@@ -1,0 +1,15 @@
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+What are the various "Mode" options available in the MDK Date Picker control?
+
+###Match
+@stored-in-ims
+[ ] Date
+[ ] calendar
+[ ] Datetime
+[ ] spinner
+[ ] Time
+[VALIDATE_7]

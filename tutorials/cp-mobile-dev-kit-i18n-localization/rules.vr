@@ -1,0 +1,27 @@
+[VALIDATE_10]
+###Rule
+multiple-choice
+
+###Question
+What are the various Display Format available in DateTime Formatter?
+
+###Match
+@stored-in-ims
+[ ] Short
+[ ] Medium
+[ ] extra long
+[ ] long
+[ ] full
+[VALIDATE_10]
+
+
+[VALIDATE_9]
+###Rule
+exact-match
+
+###Question
+What is the default value for "Format Options" generated in Currency formatter?
+
+###Match
+@stored-in-ims
+[VALIDATE_9]

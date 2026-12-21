@@ -1,0 +1,26 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Can you drop an Object cell item or an Image Cell item to static key value container?
+
+###Match
+@stored-in-ims
+[ ] maybe
+[ ] No
+[ ] Yes
+[VALIDATE_2]
+
+
+
+[VALIDATE_8]
+###Rule
+exact-match-precise
+
+###Question
+What is the OData Navigation property to access the associated SalesOrders for a given Customer?
+
+###Match
+@stored-in-ims
+[VALIDATE_8]

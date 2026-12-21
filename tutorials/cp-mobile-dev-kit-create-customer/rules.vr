@@ -1,0 +1,42 @@
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+When is DownloadOffline action in Mobile application being called?
+
+###Match
+@stored-in-ims
+[ ] On press of Sync
+[ ] On success of UploadOffline
+[ ] On failure of UploadOffline
+[VALIDATE_6]
+
+
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which UI technology is used by the mobile development kit client to display views?
+
+###Match
+@stored-in-ims
+[ ] UI5 Web components (for Web application)
+[ ] HTML rendering
+[ ] Native UI controls (for Mobile application)
+[ ] Web Dynpro
+[VALIDATE_1]
+
+
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+What is the DateOfBirth property value passed in the Customers_CreateEntity.action?
+
+###Match
+@stored-in-ims
+[VALIDATE_3]
