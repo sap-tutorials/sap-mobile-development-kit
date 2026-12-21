@@ -1,0 +1,25 @@
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+Which option allow you to create MDK extension controls for Android platform?
+
+###Match
+@stored-in-ims
+[ ] via Java Class in combination with NativeScript
+[ ] via NativeScript
+[ ] via Swift Class
+[VALIDATE_5]
+
+
+[VALIDATE_9]
+###Rule
+exact-match-precise
+
+###Question
+What is the API being used in iOS app to convert an address to get the latitude and longitude?
+
+###Match
+@stored-in-ims
+[VALIDATE_9]

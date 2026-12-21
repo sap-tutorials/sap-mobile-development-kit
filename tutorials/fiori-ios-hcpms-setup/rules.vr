@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What information do you see in the Mobile Services admin UI landing page?
+
+###Match
+@stored-in-ims
+[ ] My Alerts
+[ ] Recently Used Apps
+[ ] KPIs
+[VALIDATE_2]

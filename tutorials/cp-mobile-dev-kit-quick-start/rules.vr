@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which is main configuration file in an MDK project?
+
+###Match
+@stored-in-ims
+[ ] Main.page
+[ ] Application.app
+[ ] InitializeOffline.action
+[VALIDATE_5]

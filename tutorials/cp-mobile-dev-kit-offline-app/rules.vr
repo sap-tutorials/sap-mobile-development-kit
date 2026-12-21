@@ -1,0 +1,30 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+How does the client process the metadata on the MDK client?
+
+###Match
+@stored-in-ims
+[ ] It compiles the metadata
+[ ] It builds the metadata
+[ ] It interprets the metadata
+[ ] It creates the metadata
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What is the relation between the metadata of the MDK app and the MDK mobile client?
+
+###Match
+@stored-in-ims
+[ ] 1:n (one client, many metadata descriptions)
+[ ] 1:1 (one metadata description per client)
+[ ] m:n (many clients for many metadata descriptions)
+[ ] n:1 (many clients for one metadata description)
+[VALIDATE_4]
+

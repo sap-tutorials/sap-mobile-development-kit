@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What are some of the benefits of mobile development kit apps?
+
+###Match
+@stored-in-ims
+[ ] Cross-platform mobile development (Android & iOS)
+[ ] Consistent user experience
+[ ] Simple wallet-style user experience
+[ ] Simplified app development lifecycle
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which tool do you use to create configuration for your MDK mobile app?
+
+###Match
+@stored-in-ims
+[ ] Visual Configuration Tool (VCT)
+[ ] SAP Web IDE
+[ ] Visual Studio Code
+[ ] Mobile Services Admin UI
+[VALIDATE_2]

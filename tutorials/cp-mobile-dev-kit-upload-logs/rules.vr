@@ -1,0 +1,14 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which feature of SAP Mobile Services collects and displays log information collected on the device?
+
+###Match
+@stored-in-ims
+[ ] Connectivity
+[ ] Offline
+[ ] Client Log Upload
+[ ] App Catalog
+[VALIDATE_2]

@@ -1,0 +1,31 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+Which folder of the mobile development kit (MDK) project contains the views of your application?
+
+###Match
+@stored-in-ims
+[ ] Styles
+[ ] Objects
+[ ] Rules
+[ ] Pages
+[VALIDATE_1]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What options do you see while creating a new page?
+
+###Match
+@stored-in-ims
+[ ] Form Cell Page
+[ ] Section Page
+[ ] Bottom Navigation Page
+[ ] Tabs Page
+[ ] Extension Page
+[VALIDATE_3]
+
