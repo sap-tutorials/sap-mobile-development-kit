@@ -12,8 +12,8 @@ author_profile: https://github.com/jitendrakansal
 <!-- description --> Configure your development environment to get started with an agentic coding experience using the MCP server for mobile development kit (MDK).
 
 ## Prerequisites  
-- You have [Signed up for a trial account on SAP BTP](https://developers.sap.com/tutorials/hcp-create-trial-account.html).
-- SAP BTP production account to connect to the SAP AI core service.
+- You have BTP account with CF enabled.
+- SAP AI Core service instance.
 
 ## You will learn
 - Set up your local machine for agentic MDK development
@@ -76,7 +76,7 @@ Although this tutorial uses Cline as the example agent, the MCP server itself is
 
 - Built-in provider with a free model
 - Paid LLM provider with your API key
-- SAP AI Core via SAP BTP production account
+- SAP AI Core (via your BTP account)
 
 This step covers how to connect to **SAP AI Core** and access a deployed model from there.
 

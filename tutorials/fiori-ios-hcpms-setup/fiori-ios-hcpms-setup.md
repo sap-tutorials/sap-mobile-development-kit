@@ -2,7 +2,7 @@
 parser: v2
 auto_validation: true
 primary_tag: software-product>sap-mobile-services
-tags: [  tutorial>beginner, topic>mobile, operating-system>ios, software-product>sap-business-technology-platform, software-product>sap-mobile-services, software-product>sap-build-code, software-product>sap-build, software-product>sap-btp-sdk-for-ios, software-product>sap-btp-sdk-for-android, software-product>mobile-development-kit-client]
+tags: [ tutorial>beginner, topic>mobile, operating-system>ios, operating-system>android, software-product>sap-business-technology-platform, software-product>sap-mobile-services, software-product>sap-btp-sdk-for-ios, software-product>sap-btp-sdk-for-android, software-product>mobile-development-kit-client,software-product>sap-build-code, software-product>sap-build ]
 time: 5
 author_name: Jitendra Kansal
 author_profile: https://github.com/jitendrakansal
@@ -10,8 +10,8 @@ author_profile: https://github.com/jitendrakansal
 # Access SAP Mobile Services
 <!-- description --> Access SAP Mobile Services within a SAP Business Technology Platform account and open the Mobile Services admin UI.
 
-## Prerequisites  
-- You have [Signed Up for a trial account on SAP BTP](https://developers.sap.com/tutorials/hcp-create-trial-account.html).
+## Prerequisites
+- You have access to an SAP BTP account with a subaccount that has Cloud Foundry enabled and Mobile Services entitled.
 
 ## You will learn
   - How to access SAP Mobile Services in your BTP account
@@ -23,13 +23,11 @@ Once SAP Mobile Services is available, you can use its features in your mobile d
 
 ### Go to your global account on SAP BTP
 
-1. In your web browser, open the [SAP BTP Trial admin UI](https://account.hanatrial.ondemand.com).
+1. In your web browser, open the [SAP BTP cockpit](https://account.hana.ondemand.com) and log in.
 
-2. Provide the login details to log on to your account.
+2. Navigate to your global account.
 
-3. Navigate to the trial global account by clicking **Go To Your Trial Account**.
-
-    ![Trial global account](img-1.png)
+    ![SAP BTP Global Account Overview](img-1.png)
 
 ### Launch SAP Mobile Services admin UI
 
